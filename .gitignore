@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+server.cfg
+*.pem
+*.key
+*.log
+cache/
+db/
+txData/
+.replxx_history

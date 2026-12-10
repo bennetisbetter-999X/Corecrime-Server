@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Eventsystem</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="eventMenu">
+        <div class="panel">
+
+            <h1>Event erstellen</h1>
+            <p>Erstelle ein neues Server-Event.</p>
+
+            <label>Eventname</label>
+            <input id="eventName" type="text" placeholder="z. B. Battle Royale Event">
+
+            <label>Announcement</label>
+            <textarea id="announcement" placeholder="z. B. Um 18:00 Uhr findet ein Event statt. Nutze /joinevent."></textarea>
+
+            <label>Joinzeit in Minuten</label>
+            <input id="joinTime" type="number" value="5" min="1" max="60">
+
+            <label>Modus</label>
+            <select id="eventMode">
+                <option value="1vs1">1vs1</option>
+                <option value="br_solo">Battle Royale Solo</option>
+                <option value="br_duo">Battle Royale Duo</option>
+                <option value="br_trio">Battle Royale Trio</option>
+            </select>
+
+            <label>Map</label>
+            <select id="eventMap">
+                <option value="1vs1_dach_1">1vs1 Dach 1</option>
+                <option value="1vs1_dach_2">1vs1 Dach 2</option>
+                <option value="br_hafen">Hafen</option>
+                <option value="br_paleto_bay">Paleto Bay</option>
+                <option value="br_mirror_park">Mirror Park</option>
+            </select>
+
+            <div class="buttons">
+                <button id="startBtn">Event starten</button>
+                <button id="closeBtn">Schließen</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="eventAdminMenu">
+        <div class="panel">
+
+            <h1>Event Admin-Menü</h1>
+
+            <div class="status">
+                <div class="status-item">
+                    <strong>Eventname:</strong>
+                    <span id="adminEventName">Kein Event aktiv</span>
+                </div>
+
+                <div class="status-item">
+                    <strong>Modus:</strong>
+                    <span id="adminEventMode">-</span>
+                </div>
+
+                <div class="status-item">
+                    <strong>Map:</strong>
+                    <span id="adminEventMap">-</span>
+                </div>
+
+                <div class="status-item">
+                    <strong>Joinstatus:</strong>
+                    <span id="adminJoinStatus">Geschlossen</span>
+                </div>
+
+                <div class="status-item">
+                    <strong>Eventstatus:</strong>
+                    <span id="adminEventStatus">Kein Event aktiv</span>
+                </div>
+            </div>
+
+            <div class="participants">
+                <h3>Teilnehmerliste</h3>
+
+                <div id="participantList">
+                    <p>Keine Teilnehmer</p>
+                </div>
+            </div>
+
+            <div class="buttons">
+                <button id="closeJoinPhaseBtn">Joinphase schließen</button>
+                <button id="closeEventBtn">Event schließen</button>
+                <button id="closeAdminBtn">Schließen</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="globalAnnouncement">
+        <div class="announcement-panel">
+            <div class="announcement-title" id="globalAnnouncementTitle"></div>
+            <div class="announcement-message" id="globalAnnouncementMessage"></div>
+        </div>
+    </div>
+
+    <div id="notification">
+        <div class="title">
+            Eventsystem:
+        </div>
+
+        <div class="message">
+            <span id="notificationMessage"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Spawnselector</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="recordDuty" class="record-screen"><div class="record-card"><span>CORE CRIMELIFE</span><h1>AUFNAHMEPFLICHT</h1><p>Auf diesem Server gilt in PvP-/Support-Situationen Aufnahmepflicht. Bestätige dies, bevor du deinen Spawn auswählst.</p><button id="acceptRecord">Ich bestätige die Aufnahmepflicht</button></div></div>
+    <div id="spawnMenu">
+
+        <!-- Hintergrund-Partikel -->
+        <div class="bg-lines">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+
+        <div class="panel">
+
+            <!-- Header mit Logo -->
+            <div class="header">
+                <div class="header-logo">
+                    <div class="header-titles">
+
+                        <h1>SPAWN AUSWAHL</h1>
+                        <p>Wähle einen Standort für deinen Einstieg.</p>
+                    </div>
+                </div>
+                <div class="header-divider">
+                    <span class="divider-dot"></span>
+                    <div class="divider-line"></div>
+                    <span class="divider-dot"></span>
+                </div>
+            </div>
+
+            <!-- Spawn-Liste — wird per script.js befüllt -->
+            <div id="spawnList"></div>
+
+            <!-- Footer -->
+            <div class="footer">
+                <span class="footer-hint">ESC zum Schließen</span>
+                <span class="footer-brand">CORE CRIMELIFE</span>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
